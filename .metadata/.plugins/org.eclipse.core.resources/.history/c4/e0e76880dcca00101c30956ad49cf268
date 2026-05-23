@@ -1,0 +1,47 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Profile</title>
+    <%@ include file="/common/common_css.html" %>
+</head>
+<body>
+
+<div id="fixedHeader">
+    <%@ include file="/user/user_header.html" %>
+</div>
+
+<div class="main-div">
+    <div class="card-glass">
+        <h2>Edit Profile</h2>
+        <% 
+            String userEmail = (String) session.getAttribute("sessionKey");
+            if(userEmail != null){
+                UserDao dao = new UserDao();
+                UserDetails user = dao.userProfile(userEmail);
+                String imageUrl = request.getContextPath() + "/" + user.getProfile_pic().replace("\\", "/");
+        %>
+        <img src="<%= imageUrl %>" class="profile-img">
+        <form method="post" action="/WishCraft/UserEditProfile">
+            <div class="mb-3 text-start">
+                <label class="form-label">Phone</label>
+                <input type="text" name="phone" value="<%= user.getPhone() %>" class="form-control" required>
+            </div>
+            <div class="mb-3 text-start">
+                <label class="form-label">City</label>
+                <input type="text" name="city" value="<%= user.getCity() %>" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+        <% } %>
+    </div>
+</div>
+
+<%@ include file="/common/footer.jsp" %>
+
+</body>
+</html>

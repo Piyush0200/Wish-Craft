@@ -1,0 +1,20 @@
+@charset "UTF-8";
+
+body,html{
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	
+	
+	
+}
+
+.main-div{
+	
+	flex:1
+}
+
+
+*{
+	box-sizing: border-box; 
+}

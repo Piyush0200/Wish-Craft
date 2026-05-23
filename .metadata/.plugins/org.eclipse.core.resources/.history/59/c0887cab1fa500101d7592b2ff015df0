@@ -1,0 +1,132 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+<%@ page import="java.util.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wish Craft</title>
+
+<!-- Include all Css here -->
+<%@include file="/common/common_css.html" %>
+
+<style>
+  .main-div {
+    padding: 20px;
+  }
+
+  /* Carousel image size */
+  .carousel-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+  }
+
+  /* Optional: Adjust carousel container */
+  .carousel-container {
+    max-width: 900px;
+    margin: 40px auto;
+  }
+</style>
+
+<!-- Bootstrap CSS (if not already included in common_css.html) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+
+<div class="main-div">
+
+  <div class="container-fluid d-flex justify-content-center" style="background-color: purple;">
+    <h1 class="text-white text-center p-3">WishCraft welcomes you !!</h1>
+  </div>
+
+  <!-- Header included here -->
+  <%@include file="/common/header.html" %>
+
+  <!-- Carousel Start -->
+  <div class="carousel-container">
+    <div id="wishcraftCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators/dots -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#wishcraftCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#wishcraftCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#wishcraftCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#wishcraftCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#wishcraftCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      </div>
+
+      <!-- Carousel items -->
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="https://cdn-icons-png.flaticon.com/512/3063/3063826.png" class="d-block w-100 carousel-img" alt="Crafting Tools Vector" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Crafting Tools</h5>
+            <p>Essential tools for handmade crafts.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/2589/2589175.png" class="d-block w-100 carousel-img" alt="Gift Box Vector" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Gift Wrapping</h5>
+            <p>Beautifully wrapped gifts full of wishes.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" class="d-block w-100 carousel-img" alt="Greeting Card Vector" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Greeting Cards</h5>
+            <p>Handmade cards to express your feelings.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" class="d-block w-100 carousel-img" alt="Ribbon Vector" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Decorative Ribbons</h5>
+            <p>Add charm and elegance to your crafts.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/1099/1099092.png" class="d-block w-100 carousel-img" alt="Handmade Badge Vector" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Handmade Quality</h5>
+            <p>Each creation crafted with love and care.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carousel controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#wishcraftCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#wishcraftCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+    </div>
+  </div>
+  <!-- Carousel End -->
+
+  <!-- Footer included here -->
+  <%@include file="/common/footer.jsp" %>
+
+</div>
+
+<!-- Bootstrap JS Bundle (Popper included) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

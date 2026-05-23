@@ -1,0 +1,219 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>User Edit Profile</title>
+    <%@ include file="/common/common_css.html" %>
+
+    <style>
+        /* === FIXED BODY (allows scrolling + shows content) === */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+
+            /* FIX: allow content to appear */
+            min-height: 100vh;
+            overflow-x: hidden;
+
+            /* Animated Background */
+            background: linear-gradient(135deg, #ffe1f0 0%, #ffd6c4 25%, #f6a9d2 50%, #c9b1ff 100%);
+            background-size: 300% 300%;
+            animation: smoothFlow 18s ease infinite;
+        }
+
+        @keyframes smoothFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Light Effects */
+        .light-effect {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .beam {
+            position: absolute;
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle at center, rgba(255, 241, 200, 0.35), transparent 70%);
+            animation: beamMove 24s linear infinite;
+            filter: blur(90px);
+        }
+
+        .beam:nth-child(2) {
+            background: radial-gradient(circle at center, rgba(180, 140, 255, 0.35), transparent 70%);
+            animation-duration: 28s;
+        }
+
+        @keyframes beamMove {
+            0% { transform: translate(-10%, -10%) rotate(0deg); }
+            50% { transform: translate(60%, 60%) rotate(180deg); }
+            100% { transform: translate(-10%, -10%) rotate(360deg); }
+        }
+
+        /* Floating particles */
+        .particles {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            background-color: rgba(255, 220, 180, 0.5);
+            border-radius: 50%;
+            animation: float 15s linear infinite;
+            filter: blur(1px);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) scale(0.6); opacity: 0; }
+            30% { opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1.15); opacity: 0; }
+        }
+
+        /* Main container */
+        .main-div {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: center;
+            padding-top: 150px; /* FIX: move card into view */
+            padding-bottom: 100px;
+        }
+
+        /* Glass card */
+        .card-glass {
+            backdrop-filter: blur(25px) saturate(180%);
+            -webkit-backdrop-filter: blur(25px) saturate(180%);
+            background-color: rgba(255, 255, 255, 0.38);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 10px 50px rgba(0,0,0,0.18);
+            padding: 40px;
+            width: 420px;
+            color: #3c2c54;
+            text-align: center;
+        }
+
+        h2 {
+            font-weight: 700;
+            color: #3c145f;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255,255,255,0.95);
+            margin-bottom: 20px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.2);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #4a3d6b;
+        }
+
+        input.form-control {
+            background-color: rgba(255,255,255,0.95);
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        input.form-control:focus {
+            border-color: #b38bff;
+            box-shadow: 0 0 6px rgba(180,140,255,0.7);
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #b391ff, #ffb4d2);
+            border: none;
+            font-weight: 600;
+            color: #fff;
+            padding: 10px 0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <%@ include file="user_header.html" %>
+
+    <!-- Light effect -->
+    <div class="light-effect">
+        <div class="beam"></div>
+        <div class="beam"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles">
+        <% for (int i = 0; i < 15; i++) { %>
+            <div class="particle"
+                 style="width:<%= (int)(Math.random()*20+10) %>px;
+                        height:<%= (int)(Math.random()*20+10) %>px;
+                        left:<%= (int)(Math.random()*100) %>%;
+                        animation-delay:<%= (Math.random()*10) %>s;">
+            </div>
+        <% } %>
+    </div>
+
+<%
+    String userEmail = (String) session.getAttribute("sessionKey");
+    String userRole = (String) session.getAttribute("role");
+
+    if (userEmail != null && "user".equals(userRole)) {
+        UserDao dao = new UserDao();
+        UserDetails user = dao.userProfile(userEmail);
+        String uploadPath = request.getContextPath();
+        String imageUrl = uploadPath + "/" + user.getProfile_pic().replace("\\", "/");
+%>
+
+    <div class="main-div">
+        <div class="card-glass">
+            <h2>Edit Profile</h2>
+
+            <img src="<%= imageUrl %>" class="profile-img" alt="Profile Picture">
+
+            <form method="post" action="/WishCraft/UserEditProfile">
+                <div class="mb-3 text-start">
+                    <label class="form-label">Phone</label>
+                    <input type="text" name="phone" value="<%= user.getPhone() %>" class="form-control" required>
+                </div>
+
+                <div class="mb-3 text-start">
+                    <label class="form-label">City</label>
+                    <input type="text" name="city" value="<%= user.getCity() %>" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 mt-3">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <%@ include file="/common/footer.jsp" %>
+
+<%
+    } else {
+        request.setAttribute("message", "Unauthorized Access 🙏");
+        RequestDispatcher rd = request.getRequestDispatcher("/user/user_login.jsp");
+        rd.forward(request, response);
+    }
+%>
+
+</body>
+</html>

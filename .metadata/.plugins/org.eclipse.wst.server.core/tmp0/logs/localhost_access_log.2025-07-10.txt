@@ -1,0 +1,16 @@
+127.0.0.1 - - [10/Jul/2025:18:40:04 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:40:07 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 3097
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:40:07 +0530] "GET /VocalPad/css/custom_style.css HTTP/1.1" 404 789
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:40:07 +0530] "GET /VocalPad/images/mission.jpeg HTTP/1.1" 404 788
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:43:32 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 3097
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:43:32 +0530] "GET /VocalPad/css/custom_style.css HTTP/1.1" 404 789
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:43:33 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 3097
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:43:33 +0530] "GET /VocalPad/css/custom_style.css HTTP/1.1" 404 789
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:45:08 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 3097
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:45:08 +0530] "GET /WishCraft/css/custom_style.css HTTP/1.1" 200 174
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:45:09 +0530] "GET /WishCraft/images/mission.jpeg HTTP/1.1" 200 57449
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:54:07 +0530] "GET /CollegePortal/ConfigDemo HTTP/1.1" 200 65
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:54:07 +0530] "GET /CollegePortal/admin/admin_home.jsp HTTP/1.1" 200 375
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:54:07 +0530] "GET /CollegePortal/images/mission.jpeg HTTP/1.1" 200 57449
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:54:07 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [10/Jul/2025:18:54:07 +0530] "GET /favicon.ico HTTP/1.1" 404 763

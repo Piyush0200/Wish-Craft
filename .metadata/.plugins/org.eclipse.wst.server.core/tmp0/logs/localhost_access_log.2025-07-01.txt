@@ -1,0 +1,7 @@
+127.0.0.1 - - [01/Jul/2025:20:53:01 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:20:53:02 +0530] "GET /CollegePortal/html/header.html HTTP/1.1" 200 1809
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:20:53:02 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:20:54:28 +0530] "GET /CollegePortal/jsp/demo.jsp HTTP/1.1" 200 686
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:20:58:14 +0530] "GET /CollegePortal/jsp/include_demo.jsp HTTP/1.1" 500 2605
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:21:00:10 +0530] "GET /CollegePortal/jsp/include_demo.jsp HTTP/1.1" 200 2456
+0:0:0:0:0:0:0:1 - - [01/Jul/2025:21:01:04 +0530] "GET /CollegePortal/jsp/demo.jsp HTTP/1.1" 200 681

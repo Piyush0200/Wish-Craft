@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:59:37 +0530] "GET /WishCraft/user/wishgenerator.jsp HTTP/1.1" 200 7953
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:59:52 +0530] "POST /WishCraft/WishGenerator HTTP/1.1" 200 5535
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:13:00:21 +0530] "GET /WishCraft/user/user_registration.jsp HTTP/1.1" 200 11961
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:13:00:21 +0530] "GET /wishcraft/javascript/validation.js HTTP/1.1" 404 794
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:13:00:21 +0530] "GET /WishCraft/images/logo.webp HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:13:00:46 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 9517

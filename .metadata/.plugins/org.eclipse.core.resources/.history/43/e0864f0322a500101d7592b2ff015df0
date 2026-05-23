@@ -1,0 +1,176 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+<%@ page import="java.util.*" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wish Craft</title>
+
+<!-- Your common CSS -->
+<%@include file="/common/common_css.html" %>
+
+<!-- Swiper CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+/>
+
+<style>
+  /* Make slider full screen */
+  html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .swiper {
+    width: 50%;
+    height: 65vh; /* Full viewport height */
+  }
+
+  .swiper-slide {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+  }
+
+  .swiper-slide img {
+   /*  width: 100%; */
+    height: 65vh;
+    object-fit: cover;
+   /*  filter: brightness(0.75); */
+  }
+
+  .slide-caption {
+    position: absolute;
+    left: 40px;
+    bottom: 60px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    max-width: 400px;
+  }
+
+  .slide-caption h3 {
+    margin: 0 0 10px;
+    font-size: 2.2rem;
+    font-weight: bold;
+  }
+
+  .slide-caption p {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+
+  /* Swiper navigation arrows */
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: white;
+  }
+
+  /* Swiper pagination dots */
+  .swiper-pagination-bullet {
+    background: white;
+    opacity: 0.8;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: #d9a94e; /* golden color */
+  }
+</style>
+</head>
+<body>
+
+<!-- Your header -->
+<%@include file="/common/header.html" %>
+
+<!-- Swiper slider -->
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide">
+      <img src="https://cdn-icons-png.flaticon.com/512/3063/3063826.png" alt="Crafting Tools" />
+      <div class="slide-caption">
+        <h3>Crafting Tools</h3>
+        <p>Essential tools for handmade crafts.</p>
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://cdn-icons-png.flaticon.com/512/2589/2589175.png" alt="Gift Box" />
+      <div class="slide-caption">
+        <h3>Gift Wrapping</h3>
+        <p>Beautifully wrapped gifts full of wishes.</p>
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="Greeting Cards" />
+      <div class="slide-caption">
+        <h3>Greeting Cards</h3>
+        <p>Handmade cards to express your feelings.</p>
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Decorative Ribbons" />
+      <div class="slide-caption">
+        <h3>Decorative Ribbons</h3>
+        <p>Add charm and elegance to your crafts.</p>
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://cdn-icons-png.flaticon.com/512/1099/1099092.png" alt="Handmade Badge" />
+      <div class="slide-caption">
+        <h3>Handmade Quality</h3>
+        <p>Each creation crafted with love and care.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pagination dots -->
+  <div class="swiper-pagination"></div>
+
+  <!-- Navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+</div>
+
+<!-- Your footer -->
+<%@include file="/common/footer.jsp" %>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+<script>
+  const swiper = new Swiper('.mySwiper', {
+    loop: true,
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+  });
+</script>
+
+</body>
+</html>

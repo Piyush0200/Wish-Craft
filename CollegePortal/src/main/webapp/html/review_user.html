@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Reviews</title>
+
+  <!-- Font Awesome CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <style>
+    /* BODY BACKGROUND */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7fafc;
+      color: #333;
+    }
+
+    /* HEADER */
+    .header {
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .header .contact {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      font-size: 15px;
+    }
+
+    .header i {
+      margin-right: 8px;
+      color: #f1c40f;
+    }
+
+    /* REVIEWS CONTAINER */
+    .reviews-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    /* REVIEW CARDS */
+    .review-card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: transform 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .review-card h2 {
+      margin: 0 0 15px;
+      font-size: 22px;
+      color: #2c3e50;
+      letter-spacing: 0.5px;
+    }
+
+    .stars {
+      color: #f1c40f;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    .review-card p {
+      margin: 0;
+      color: #555;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* Alternate background color for one card */
+    .review-card.alt {
+      background-color: #e8f7ff;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="contact">
+      <span><i class="fas fa-phone"></i> 9415591794</span>
+      <span><i class="fas fa-envelope"></i> support@yourbusiness.com</span>
+    </div>
+  </div>
+
+  <!-- REVIEWS CONTAINER -->
+  <div class="reviews-container">
+
+    <!-- REVIEW CARD 1 -->
+    <div class="review-card">
+      <h2>NAME : Neha</h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>
+        Review Text : I’m really impressed with the team’s professionalism and attention to detail. 
+        My order was delivered on time and exactly as described. Highly recommended!
+      </p>
+    </div>
+
+    <!-- REVIEW CARD 2 (With background color) -->
+    <div class="review-card alt">
+      <h2>NAME : Merry</h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>
+        Review Text : The product quality is good overall, but customer service could be faster in 
+        responding to emails. Still, I would purchase again because of the fair pricing.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD 3 -->
+    <div class="review-card">
+      <h2>NAME : Aira </h2>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <p>
+        Review Text : Absolutely outstanding service from start to finish! 
+        The staff were friendly, helpful, and made the entire process seamless. 
+        I’ll definitely be coming back.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    Created by NOBITAA
+  </footer>
+
+</body>
+</html>

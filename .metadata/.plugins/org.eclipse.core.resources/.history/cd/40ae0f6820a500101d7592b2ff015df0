@@ -1,0 +1,183 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+<%@ page import="java.util.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Wish Craft</title>
+
+  <!-- Include all CSS (custom CSS + Bootstrap) -->
+  <%@include file="/common/common_css.html" %>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <style>
+    /* Main layout padding */
+    .main-div {
+      padding: 0;
+      margin: 0;
+    }
+
+    /* Fullscreen Swiper */
+    .swiper {
+      width: 100%;
+      height: 100vh;
+    }
+
+    .swiper-slide {
+      position: relative;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slide-caption {
+      position: absolute;
+      bottom: 40px;
+      left: 50px;
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px 25px;
+      border-radius: 5px;
+      max-width: 400px;
+    }
+
+    .slide-caption h3 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .slide-caption p {
+      margin: 5px 0 0;
+    }
+
+    /* Header banner */
+    .welcome-banner {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      background-color: purple;
+      z-index: 10;
+    }
+
+    .welcome-banner h1 {
+      margin: 0;
+      padding: 15px;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div class="main-div">
+
+  <!-- Welcome banner -->
+  <div class="welcome-banner">
+    <h1>WishCraft welcomes you !!</h1>
+  </div>
+
+  <!-- Header include -->
+  <%@include file="/common/header.html" %>
+
+  <!-- Swiper Fullscreen Slider -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <img src="https://cdn-icons-png.flaticon.com/512/3063/3063826.png" alt="Crafting Tools">
+        <div class="slide-caption">
+          <h3>Crafting Tools</h3>
+          <p>Essential tools for handmade crafts.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://cdn-icons-png.flaticon.com/512/2589/2589175.png" alt="Gift Box">
+        <div class="slide-caption">
+          <h3>Gift Wrapping</h3>
+          <p>Beautifully wrapped gifts full of wishes.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="Greeting Card">
+        <div class="slide-caption">
+          <h3>Greeting Cards</h3>
+          <p>Handmade cards to express your feelings.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Ribbons">
+        <div class="slide-caption">
+          <h3>Decorative Ribbons</h3>
+          <p>Add charm and elegance to your crafts.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://cdn-icons-png.flaticon.com/512/1099/1099092.png" alt="Handmade Badge">
+        <div class="slide-caption">
+          <h3>Handmade Quality</h3>
+          <p>Each creation crafted with love and care.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation buttons -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Pagination Dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Footer include -->
+  <%@include file="/common/footer.jsp" %>
+
+</div>
+
+<!-- Bootstrap JS Bundle (if needed for rest of your layout) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+<!-- Swiper Config -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    effect: 'fade',
+    fadeEffect: {
+      crossFade: true
+    },
+  });
+</script>
+
+</body>
+</html>

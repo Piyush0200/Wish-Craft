@@ -1,0 +1,154 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>User Edit Profile</title>
+    <%@ include file="/user/user_header.html" %>
+    
+    <%@ include file="/common/common_css.html" %>
+
+    <style>
+        /* ======================= BODY BACKGROUND ======================= */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+
+        /* ======================= FIXED HEADER ======================= */
+        #fixedHeader {
+            position: relative;  /* or 'fixed' if you want sticky header */
+            top: 0;
+            width: 100%;
+            z-index: 9999;       /* always on top */
+        }
+
+        /* ======================= MAIN CARD ======================= */
+        .main-div {
+            display: flex;
+            justify-content: center;
+            padding: 120px 20px 40px 20px; /* top padding to leave space for header */
+        }
+
+        .card-glass {
+            backdrop-filter: blur(25px) saturate(180%);
+            background-color: rgba(255, 255, 255, 0.38);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 10px 50px rgba(0,0,0,0.18);
+            padding: 40px;
+            width: 420px;
+            text-align: center;
+            color: #3c2c54;
+        }
+
+        h2 {
+            font-weight: 700;
+            color: #3c145f;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255,255,255,0.95);
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #4a3d6b;
+        }
+
+        input.form-control {
+            background-color: rgba(255,255,255,0.95);
+            border: 1px solid rgba(0,0,0,0.15);
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        input.form-control:focus {
+            border-color: #b38bff;
+            box-shadow: 0 0 6px rgba(180,140,255,0.7);
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #b391ff, #ffb4d2);
+            border: none;
+            font-weight: 600;
+            color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= FIXED HEADER ================= -->
+<div id="fixedHeader">
+    <%@ include file="user_header.html" %>
+</div>
+
+<%
+String userEmail = (String) session.getAttribute("sessionKey");
+String userRole = (String) session.getAttribute("role");
+
+if (userEmail != null && "user".equals(userRole)) {
+    UserDao dao = new UserDao();
+    UserDetails user = dao.userProfile(userEmail);
+    String uploadPath = request.getContextPath();
+    String imageUrl = uploadPath + "/" + user.getProfile_pic().replace("\\", "/");
+%>
+
+<!-- ================= MAIN CARD ================= -->
+<div class="main-div">
+    <div class="card-glass">
+        <h2>Edit Profile</h2>
+
+        <img src="<%= imageUrl %>" class="profile-img">
+
+        <form method="post" action="/WishCraft/UserEditProfile">
+
+            <div class="mb-3 text-start">
+                <label class="form-label">Phone</label>
+                <input type="text" name="phone" value="<%= user.getPhone() %>" class="form-control" required>
+            </div>
+
+            <div class="mb-3 text-start">
+                <label class="form-label">City</label>
+                <input type="text" name="city" value="<%= user.getCity() %>" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+
+        </form>
+    </div>
+</div>
+
+<%@ include file="/common/footer.jsp" %>
+
+<%
+} else {
+    request.setAttribute("message", "Unauthorized Access 🙏");
+    RequestDispatcher rd = request.getRequestDispatcher("/user/user_login.jsp");
+    rd.forward(request, response);
+}
+%>
+
+</body>
+</html>

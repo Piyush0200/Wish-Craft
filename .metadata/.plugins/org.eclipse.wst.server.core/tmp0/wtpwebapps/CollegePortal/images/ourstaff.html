@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Our Staff Details</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: lightgreen;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header {
+      height: 60px;
+      background-color:pink;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header h1 {
+      color: #ecf0f1;
+      font-size: 26px;
+      margin: 0;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 0;
+    }
+
+    .box {
+      width: 90%;
+      max-width: 900px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      padding: 25px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #d0d7de;
+      padding: 12px;
+      text-align: center;
+      font-size: 15px;
+    }
+
+    th {
+      background-color: #5d6d7e;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    img.staff-img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .footer {
+      background-color: purple;
+      color: #ecf0f1;
+      font-weight: bold;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+
+    @media (max-width: 600px) {
+      .box {
+        padding: 15px;
+      }
+
+      th, td {
+        font-size: 13px;
+        padding: 10px;
+      }
+
+      .header h1 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Our Staff Details</h1>
+  </div>
+
+  <div class="container">
+    <div class="box">
+      <table>
+        <tr>
+          <th>NAME</th>
+          <th>Designation</th>
+          <th>Phone</th>
+          <th>Image</th>
+        </tr>
+        <tr>
+          <td>Mr. Avi</td>
+          <td>HOD</td>
+          <td>8400267536</td>
+          <td><img src="/CollegePortal/images/pexels-einfoto-2305098.jpg" alt="Avi" class="staff-img" /></td>
+        </tr>
+        <tr>
+          <td>Miss Shivani</td>
+          <td>Principal</td>
+          <td>1545725256</td>
+          <td><img src="/CollegePortal/images/pexels-hillaryfox-1595385.jpg" alt="Shivani" class="staff-img" /></td>
+        </tr>
+        <tr>
+          <td>Mr.Deep</td>
+          <td>Dean</td>
+          <td>9212092120</td>
+          <td><img src="/CollegePortal/images/pexels-jahoo-867092.jpg" alt="Deep" class="staff-img" /></td>
+        </tr>
+        <tr>
+          <td>Mr.Sumit</td>
+          <td>TPO</td>
+          <td>1125532552</td>
+          <td><img src="/CollegePortal/images/pexels-mahima-518693-1250260.jpg" alt="Sumit" class="staff-img" /></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="footer">
+    Created by Nobita
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+127.0.0.1 - - [22/Feb/2026:20:31:36 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 9517
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/1.jpg.jpg HTTP/1.1" 200 15479897
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/2.jpg.jpg HTTP/1.1" 200 2209889
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/3.jpg.jpg HTTP/1.1" 200 910228
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/christmas-greetings-concept.jpg HTTP/1.1" 200 7001959
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/css/custom_style.css HTTP/1.1" 200 174
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/logo.webp HTTP/1.1" 200 20868
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:37 +0530] "GET /WishCraft/images/49814.jpg HTTP/1.1" 200 4497805
+0:0:0:0:0:0:0:1 - - [22/Feb/2026:20:31:38 +0530] "GET /WishCraft/images/mission.jpeg HTTP/1.1" 200 57449

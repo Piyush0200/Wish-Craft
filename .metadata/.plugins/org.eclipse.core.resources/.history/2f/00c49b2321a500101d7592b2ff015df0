@@ -1,0 +1,189 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<%@ page import="wishcraft.beans.*" %>
+<%@ page import="wishcraft.dao.*" %>
+<%@ page import="java.util.*" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>WishCraft</title>
+
+  <!-- Include your shared CSS (Bootstrap, custom styles, etc.) -->
+  <%@include file="/common/common_css.html" %>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+    }
+
+    .main-div {
+      padding: 0;
+      margin: 0;
+    }
+
+    /* Welcome banner */
+    .welcome-banner {
+      width: 100%;
+      background-color: purple;
+    }
+
+    .welcome-banner h1 {
+      margin: 0;
+      padding: 15px;
+      color: white;
+      text-align: center;
+    }
+
+    /* Swiper just below header */
+    .swiper {
+      width: 100%;
+      height: calc(100vh - 100px); /* Adjust height to fit below banner + header */
+    }
+
+    .swiper-slide {
+      position: relative;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slide-caption {
+      position: absolute;
+      bottom: 40px;
+      left: 50px;
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px 25px;
+      border-radius: 5px;
+      max-width: 400px;
+    }
+
+    .slide-caption h3 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .slide-caption p {
+      margin: 5px 0 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="main-div">
+
+  <!-- Welcome Banner -->
+  <div class="welcome-banner">
+    <h1>WishCraft welcomes you !!</h1>
+  </div>
+
+  <!-- Header Include -->
+  <%@include file="/common/header.html" %>
+
+  <!-- Swiper Fullscreen Slider with Theme Images -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1: Handmade Gifts -->
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1606312618395-32f7ac2ba6c0?auto=format&fit=crop&w=1740&q=80" alt="Handmade Gifts">
+        <div class="slide-caption">
+          <h3>Handmade Gifts</h3>
+          <p>Thoughtful gifts crafted with love and creativity.</p>
+        </div>
+      </div>
+
+      <!-- Slide 2: Gift Wrapping -->
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1607083207630-8d4d72f23f56?auto=format&fit=crop&w=1740&q=80" alt="Gift Wrapping">
+        <div class="slide-caption">
+          <h3>Elegant Gift Wrapping</h3>
+          <p>Beautifully wrapped gifts for every special moment.</p>
+        </div>
+      </div>
+
+      <!-- Slide 3: Craft Tools -->
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1607860108852-9c3e0219400b?auto=format&fit=crop&w=1740&q=80" alt="Craft Tools">
+        <div class="slide-caption">
+          <h3>Creative Tools</h3>
+          <p>Essential tools for perfect handmade creations.</p>
+        </div>
+      </div>
+
+      <!-- Slide 4: Greeting Cards -->
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1589887024691-8015851b6d14?auto=format&fit=crop&w=1740&q=80" alt="Greeting Cards">
+        <div class="slide-caption">
+          <h3>Greeting Cards</h3>
+          <p>Custom cards that express your feelings beautifully.</p>
+        </div>
+      </div>
+
+      <!-- Slide 5: Craft Decorations -->
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1545235617-9465d2a4eafa?auto=format&fit=crop&w=1740&q=80" alt="Craft Decorations">
+        <div class="slide-caption">
+          <h3>Craft Decorations</h3>
+          <p>Enhance every gift with colorful and creative decor.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Swiper Navigation -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Swiper Pagination -->
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Footer Include -->
+  <%@include file="/common/footer.jsp" %>
+
+</div>
+
+<!-- Bootstrap JS (if needed) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+<!-- Swiper Initialization -->
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    effect: 'fade',
+    fadeEffect: {
+      crossFade: true
+    },
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+D:\precursor_javainternship\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1403866243.index
+2156523221.index
+4128368778.index
+1998596669.index
+2737495333.index
+584396310.index
+3209032708.index

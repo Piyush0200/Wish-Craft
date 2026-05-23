@@ -1,0 +1,16 @@
+127.0.0.1 - - [13/Aug/2025:10:08:24 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:08:25 +0530] "GET /WishCraft/jsp/contact_us.jsp HTTP/1.1" 200 7175
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:08:25 +0530] "GET /WishCraft/javascript/validation.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:08:25 +0530] "GET /WishCraft/css/custom_style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:08:25 +0530] "GET /WishCraft/images/mission.jpeg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:23:00 +0530] "GET /WishCraft/jsp/contact_us.jsp HTTP/1.1" 200 7085
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:10:26:24 +0530] "GET /WishCraft/jsp/contact_us.jsp HTTP/1.1" 200 7215
+127.0.0.1 - - [13/Aug/2025:11:03:13 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:03:14 +0530] "GET /WishCraft/CreateCookies HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:03:14 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [13/Aug/2025:11:17:04 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:17:04 +0530] "GET /WishCraft/ReadCookie HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:18:46 +0530] "GET /WishCraft/ReadCookie HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2025:11:22:39 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:22:40 +0530] "GET /WishCraft/ReadCookie HTTP/1.1" 500 1497
+0:0:0:0:0:0:0:1 - - [13/Aug/2025:11:22:40 +0530] "GET /wishcraft/images/Funniest%20animated%20GIFs%20from%202015.gif HTTP/1.1" 404 821

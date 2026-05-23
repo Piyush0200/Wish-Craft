@@ -1,0 +1,8 @@
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:05:04 +0530] "GET /WishCraft/jsp/contact_us.jsp HTTP/1.1" 200 9479
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:07:29 +0530] "GET /WishCraft/user/user_registration.jsp HTTP/1.1" 200 11961
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:07:29 +0530] "GET /wishcraft/javascript/validation.js HTTP/1.1" 404 794
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:08:52 +0530] "GET /MapMyService/UserRegistration?uEmail=admin%40gmail.com HTTP/1.1" 404 785
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:09:32 +0530] "GET /MapMyService/UserRegistration?uEmail=user1%40gmail.com HTTP/1.1" 404 785
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:11:44 +0530] "GET /WishCraft/admin/admin_login.jsp HTTP/1.1" 200 9893
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:12:59 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 9517
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:13:13:02 +0530] "GET /WishCraft/user/userlogin.jsp HTTP/1.1" 200 10835

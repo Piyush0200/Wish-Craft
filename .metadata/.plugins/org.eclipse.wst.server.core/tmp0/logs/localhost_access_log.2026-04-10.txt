@@ -1,0 +1,16 @@
+127.0.0.1 - - [10/Apr/2026:15:34:29 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:34:31 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 9517
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:34:36 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 9517
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:34:38 +0530] "GET /WishCraft/jsp/about_us.jsp HTTP/1.1" 200 12633
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:34:38 +0530] "GET /WishCraft/images/Piyush%20passport%20photo.jpeg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:34:54 +0530] "GET /WishCraft/jsp/contact_us.jsp HTTP/1.1" 200 9479
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:35:52 +0530] "POST /WishCraft/ContactUs HTTP/1.1" 200 9795
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:35:59 +0530] "GET /WishCraft/user/user_registration.jsp HTTP/1.1" 200 11955
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:35:59 +0530] "GET /wishcraft/javascript/validation.js HTTP/1.1" 404 794
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:36:45 +0530] "GET /Wishcraft/UserRegistration?uEmail=shukla12%40gmail%2Ccom HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:37:05 +0530] "POST /Wishcraft/UserRegistration HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:37:05 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:37:24 +0530] "POST /Wishcraft/UserRegistration HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:37:36 +0530] "POST /Wishcraft/UserRegistration HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:37:58 +0530] "POST /Wishcraft/UserRegistration HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [10/Apr/2026:15:39:07 +0530] "POST /Wishcraft/UserRegistration HTTP/1.1" 404 782

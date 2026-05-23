@@ -1,0 +1,11 @@
+127.0.0.1 - - [18/Aug/2025:00:11:22 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:00:11:24 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 5138
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:00:11:27 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 5138
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:00:11:28 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 5138
+127.0.0.1 - - [18/Aug/2025:21:04:35 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:04:37 +0530] "GET /WishCraft/jsp/index.jsp HTTP/1.1" 200 5138
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:04:37 +0530] "GET /WishCraft/images/mission.jpeg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:04:37 +0530] "GET /WishCraft/userPic/RiyaShukla.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:08:25 +0530] "GET /WishCraft/admin/admin_login.jsp HTTP/1.1" 200 4128
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:08:54 +0530] "GET /WishCraft/user/userlogin.jsp HTTP/1.1" 200 4193
+0:0:0:0:0:0:0:1 - - [18/Aug/2025:21:08:54 +0530] "GET /favicon.ico HTTP/1.1" 404 763
